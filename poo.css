@@ -1,0 +1,59 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    background-color: gray;
+}
+
+header{
+    margin-top: 60px;
+    margin-bottom: 35px;
+    text-align: center;
+    font-size: large;
+    font-size: 50px;
+}
+
+
+th, td{
+    border: 1px solid;
+    font-size: 20px;
+    
+}
+table {
+  border-collapse: collapse;
+  width: 400px;          /* largura fixa */
+  margin: 20px auto;     /* centraliza na tela */
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.box{
+   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.box label{
+    margin-bottom: 15px;
+    font-size: 35px;
+}
+
+.box input{
+    margin-bottom: 15px;
+    border: solid;
+    border-radius: 10px;
+}
+
+.box button{
+    border-radius: 10px;
+    border: solid;
+    background-color:rgb(180, 180, 180);
+    width: 100px;
+}
+
+h2{
+    margin-top: 10px;
+    text-align: center;
+}
